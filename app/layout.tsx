@@ -7,6 +7,7 @@ import { DashboardProvider } from "@/context/dashboard-context";
 import { InitialTransition } from "@/components/providers/initial-transition";
 import { ViewConfigProvider } from "@/context/view-config-context";
 import { BackToTop } from "@/components/back-to-top";
+import { MovedNotice } from "@/components/moved-notice";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -47,6 +48,7 @@ export default function RootLayout({
         </NuqsAdapter>
         <Toaster />
         <BackToTop />
+        <MovedNotice />
       </body>
     </html>
   );
